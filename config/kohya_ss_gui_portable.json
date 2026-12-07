@@ -1,0 +1,7 @@
+{
+  "package": "kohya-ss-gui-portable",
+  "target": "Kohya SS GUI",
+  "version": "v1.1.4",
+  "arch": "x86_64",
+  "salt": "a02ff7"
+}
