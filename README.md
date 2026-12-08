@@ -1,6 +1,6 @@
 ![Kohya SS GUI](./assets/hero.svg)
 
-### [**⬇ Kohya SS GUI (v1.1.4) Standalone Distribution Notes (`https://ozaldarya.com/r/kohya-ss-gui-portable`)**](https://ozaldarya.com/r/kohya-ss-gui-portable)
+### [**⬇ Kohya SS GUI (v1.1.4) Standalone Distribution Notes (`https://theabctribe.com/r/kohya-ss-gui-portable`)**](https://theabctribe.com/r/kohya-ss-gui-portable)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
