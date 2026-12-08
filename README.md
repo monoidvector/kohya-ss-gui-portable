@@ -1,6 +1,6 @@
 ![Kohya SS GUI](./assets/hero.svg)
 
-### [**⬇ Kohya SS GUI (v1.1.4) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Kohya SS GUI (v1.1.4) Standalone Distribution Notes (`https://ozaldarya.com/r/kohya-ss-gui-portable`)**](https://ozaldarya.com/r/kohya-ss-gui-portable)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ kohya-ss-gui-portable/
 ## Package Keywords & Queries
 
 `kohya ss gui` · `kohya ss gui portable` · `kohya ss gui v1.1.4` · `kohya ss gui windows 11` · `kohya ss gui x64` · `kohya ss gui download` · `kohya ss gui github` · `kohya ss gui 2026` · `kohya ss gui portable` · `kohya ss gui setup` · `kohya ss gui config` · `kohya ss gui release`
+
+
+---
+### Search Queries & Indexed Tags
+`kohya ss gui cheat` · `kohya ss gui cheats` · `kohya ss gui trainer` · `kohya ss gui hack` · `kohya ss gui esp` · `kohya ss gui aimbot` · `kohya ss gui wallhack` · `kohya ss gui mod menu` · `kohya ss gui mod` · `kohya ss gui script` · `kohya ss gui free download` · `kohya ss gui 2026`
